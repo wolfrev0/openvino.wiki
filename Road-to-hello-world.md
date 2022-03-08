@@ -1,5 +1,5 @@
-NOTE: Not Tested
-NOTE: based on https://github.com/openvinotoolkit/openvino/wiki
+NOTE: Not Tested  
+NOTE: based on https://github.com/openvinotoolkit/openvino/wiki  
 1. git clone openvino; cd openvino
 2. git submodule update --init --recursive
 3. chmod +x install_build_dependencies.sh; ./install_build_dependencies.sh
@@ -10,7 +10,7 @@ NOTE: based on https://github.com/openvinotoolkit/openvino/wiki
 8. make -j4
 9. ./bin/intel64/Debug/hello_classification #done
 
-Trouble Shooting
+Trouble Shooting  
 * git submodule error: RPC failed; curl 56 GnuTLS recv error [TL;DR] unexpectedly
   * git config --global http.postBuffer 1048576000
 * When running `make`, cc1plus dies.
