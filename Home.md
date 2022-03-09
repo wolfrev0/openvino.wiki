@@ -1,4 +1,8 @@
 Welcome to the tuxedcat/openvino wiki!
 
-INDEX
-1. [Road to hello classification](https://github.com/tuxedcat/openvino/wiki/Road-to-hello-classification)
+Useful Resources
+1. OneNote
+2. openvinotoolkit/openvino wiki
+3. openvino READMEs
+
+NOTE: many docs are out dated. If it doesn't go well, you need to skip it and read it selectively.
