@@ -6,3 +6,4 @@ Useful Resources
 3. openvino READMEs
 
 NOTE: many docs are out dated. If it doesn't go well, you need to skip it and read it selectively.
+NOTE: GPU,OpenCL 관련된건 전부 루트권한(sudo)로 실행해야함. 아니면 Device인식부터 안되는듯.
