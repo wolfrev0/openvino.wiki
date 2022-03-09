@@ -19,10 +19,10 @@ Trouble Shooting
   * make -j4 (or even lower thread count)
 
 # Hello Classification!
-./thirdparty/open_model_zoo/tools/model_tools/downloader.py --name squeezenet1.1 --output_dir ./models
-cd openvino/tools/mo/
-pip install -e .
-python3 -m mo --input_model models/public/squeezenet1.1/squeezenet1.1.caffemodel --data_type FP16 --output_dir models/optimized
-cd ~/openvino
-wget https://storage.openvinotoolkit.org/data/test_data/images/cat.jpg -P ./inputs
-sudo ./bin/intel64/Debug/hello_classification models/optimized/squeezenet1.1.xml inputs/cat.jpg GPU
+1. ./thirdparty/open_model_zoo/tools/model_tools/downloader.py --name squeezenet1.1 --output_dir ./models
+2. cd openvino/tools/mo/
+3. pip install -e .
+4. python3 -m mo --input_model models/public/squeezenet1.1/squeezenet1.1.caffemodel --data_type FP16 --output_dir models/optimized
+5. cd ~/openvino
+6. wget https://storage.openvinotoolkit.org/data/test_data/images/cat.jpg -P ./inputs
+7. sudo ./bin/intel64/Debug/hello_classification models/optimized/squeezenet1.1.xml inputs/cat.jpg GPU
