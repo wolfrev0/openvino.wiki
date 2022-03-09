@@ -1,3 +1,4 @@
+# Hello World!
 NOTE: Not Tested  
 NOTE: based on https://github.com/openvinotoolkit/openvino/wiki  
 1. git clone openvino; cd openvino
@@ -16,3 +17,7 @@ Trouble Shooting
 * When running `make`, cc1plus dies.
   * Causation: Out of Memory
   * make -j4 (or even lower thread count)
+
+# Hello Classification!
+pip install openvino-dev
+(WIP)
