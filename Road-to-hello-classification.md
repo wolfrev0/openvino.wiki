@@ -6,9 +6,9 @@ NOTE: based on https://github.com/openvinotoolkit/openvino/wiki
 3. chmod +x install_build_dependencies.sh; ./install_build_dependencies.sh
 4. mkdir build && cd build
 5. cmake -DCMAKE_BUILD_TYPE=Debug ..
-6. make -j4 #Too many thread kills cc1plus by Out of Memor
+6. make -j12 #NOTE: Too many thread kills cc1plus by Out of Memory
 7. Write `slog::info << "hello world" << slog::endl;` to openvino/samples/cpp/hello_classification/main.cpp
-8. make -j4
+8. make -j12
 9. ./bin/intel64/Debug/hello_classification #done
 
 Trouble Shooting  
