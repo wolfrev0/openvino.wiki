@@ -2,7 +2,7 @@
 NOTE: Not Tested  
 NOTE: based on https://github.com/openvinotoolkit/openvino/wiki  
 1. git clone openvino; cd openvino
-2. git submodule update --init --recursive --force
+2. git submodule init && git submodule update --recursive --force
 3. chmod +x install_build_dependencies.sh; ./install_build_dependencies.sh
 4. mkdir build && cd build
 5. cmake -DCMAKE_BUILD_TYPE=Debug -GNinja ..  
