@@ -8,9 +8,11 @@
 cmake -DENABLE_TESTS=ON -DCMAKE_BUILD_TYPE=Debug -DENABLE_CLDNN=ON -DENABLE_INTEL_GNA=OFF -DENABLE_INTEL_MYRIAD=OFF -DENABLE_INTEL_MYRIAD_COMMON=OFF -DENABLE_DEBUG_CAPS=ON -DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=gold -DENABLE_OV_ONNX_FRONTEND=OFF -DENABLE_OV_TF_FRONTEND=OFF -DENABLE_OV_PADDLE_FRONTEND=OFF -GNinja ..  
 아래는 릴리즈빌드  
 cmake -DENABLE_TESTS=ON -DCMAKE_BUILD_TYPE=Release -DENABLE_CLDNN=ON -DENABLE_INTEL_GNA=OFF -DENABLE_INTEL_MYRIAD=OFF -DENABLE_INTEL_MYRIAD_COMMON=OFF -DENABLE_DEBUG_CAPS=ON -DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=gold -DENABLE_OV_ONNX_FRONTEND=OFF -DENABLE_OV_TF_FRONTEND=OFF -DENABLE_OV_PADDLE_FRONTEND=OFF -GNinja ..
-6. cd ..
-7. mkdir -p build &&cd build && ninja -j$(nproc) ov_gpu_unit_tests openvino_intel_gpu_plugin onednn_gpu_build && cd .. && bin/intel64/Debug/ov_gpu_unit_tests --device_suffix=1 --gtest_filter=
+6. cd build && ninja -j$(nproc)
+7. cd ..
 8. ./bin/intel64/Debug/hello_classification #done
+
+mkdir -p build && cd build && ninja -j$(nproc) ov_gpu_unit_tests openvino_intel_gpu_plugin onednn_gpu_build && cd .. && bin/intel64/Debug/ov_gpu_unit_tests --device_suffix=1 --gtest_filter=
 
 # Hello Classification!
 1. ./thirdparty/open_model_zoo/tools/model_tools/downloader.py --name squeezenet1.1 --output_dir ./models
